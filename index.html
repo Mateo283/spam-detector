@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+    <html lang="en"> 
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Spam Detector</title>
+            <link rel="stylesheet" href="style.css"
+        </head>
+        <body>
+            <div class="container">
+                <h1>Spam Detector</h1>
+                <p class="subtitle">AI-powered message detection <br> Made by Jan M. 8A</p>
+
+                <textarea id="message" placeholder="Paste your message here..."></textarea>
+
+                <button id="checkButton">CHECK MESSAGE</button>
+                <div class="result-box">
+                <h2 id="result">Your result will appear here</h2>
+                </div>
+
+                <p class="feedback">Was this result correct?</p>
+                <div class="stats">
+                    <p>👍Correct: <span id="correctCount">0</span></p>
+                    <p>👎Incorrect: <span id="incorrectCount">0</span></p>
+                    <p>📝Total: <span id="totalCount">0</span></p>
+                </div>
+            
+                <div class="feedback-buttons">
+                    <button id="yesButton">👍</button>
+                    <button id="noButton">👎</button>
+                </div>
+
+                <p id="feedbackMessage"></p>
+
+                <button id="clearButton">CLEAR</button>
+                </div>
+
+                <script src="trainingData.js"></script>
+                <script src="script.js"></script>
+            </body>
+            </html>
